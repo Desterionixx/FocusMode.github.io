@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090E26" />
+      <stop offset="40%" stop-color="#232258" />
+      <stop offset="70%" stop-color="#6B3F6E" />
+      <stop offset="100%" stop-color="#E28178" />
+    </linearGradient>
+    <linearGradient id="sun1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF0" />
+      <stop offset="35%" stop-color="#FFD672" />
+      <stop offset="100%" stop-color="#FF7F59" />
+    </linearGradient>
+    <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3A193E" />
+      <stop offset="100%" stop-color="#14081E" />
+    </linearGradient>
+    <filter id="glow1" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg1)" />
+  <circle cx="32" cy="34" r="14" fill="url(#sun1)" filter="url(#glow1)" />
+  <path d="M0 45 C16 41, 24 38, 40 43 C50 45, 58 42, 64 45 V64 H0 Z" fill="#1B1135" />
+  <path d="M0 50 C12 47, 26 44, 42 49 C54 52, 59 50, 64 52 V64 H0 Z" fill="url(#hill1)" />
+  <path d="M47 13 C41 13, 38 17, 38 21 C38 25, 41 29, 47 29 C44 29, 41 26, 41 21 C41 16, 44 13, 47 13 Z" fill="#F4EFD8" opacity="0.85" />
+</svg>
